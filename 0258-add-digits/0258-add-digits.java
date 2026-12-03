@@ -2,8 +2,8 @@ class Solution {
     public int addDigits(int num) {
         while(num>=10){//Continue until num becomes a single-digit number
             int sum=0;//Reset sum for every new round of digit addition
-            while(num>0){//Extract all digits from the curr number
-                int digit=num%10;
+            while(num>0){
+                int digit=num%10;//Extract all digits from the curr number
                 sum=sum+digit;//Add the extracted digit to sum
                 num=num/10;
             }
